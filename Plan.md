@@ -2,6 +2,9 @@
 
 # To specify
 
+## Style
+- prototype is vibe coded, customer to request a real style [check free styles here](https://www.figma.com/files/team/1592299713846933209/resources/community/search?query=website&resource_type=files&editor_type=all&price=all&sort_by=relevancy&fuid=1592299711259070594)
+
 ## Matching system
 
 ### How to match users with workers
